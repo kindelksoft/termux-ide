@@ -1,0 +1,4 @@
+#
+alias TREXT="cd ${TERMUX_EXTERNAL}"
+alias TRPRS="cd ${TERMUX_PROJEKTS}"
+alias TRSCR="cd ${TERMUX_SCRIPTS}"
